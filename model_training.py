@@ -1,5 +1,5 @@
 import os
-import joblib
+from joblib import dump, load
 import pandas as pd
 
 from sklearn.mixture import GaussianMixture
@@ -27,8 +27,8 @@ gmm = GaussianMixture(
 gmm.fit(X_scaled)
 
 # Save
-joblib.dump(gmm, "models/gmm.pkl")
-joblib.dump(scaler, "models/scaler.pkl")
+dump(gmm, "models/gmm.pkl")
+dump(scaler, "models/scaler.pkl")
 
 print("✅ GMM Model Saved")
 print("✅ Scaler Saved")

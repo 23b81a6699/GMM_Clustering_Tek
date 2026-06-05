@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import joblib
+from joblib import dump, load
 
 from sklearn.metrics import silhouette_score
 
@@ -134,8 +134,8 @@ section[data-testid="stSidebar"] {
 # LOAD FILES
 # --------------------------------------------------
 
-gmm = joblib.load("models/gmm.pkl")
-scaler = joblib.load("models/scaler.pkl")
+gmm = load("models/gmm.pkl")
+scaler = load("models/scaler.pkl")
 
 df = pd.read_csv("data/Mall_Customers.csv")
 
