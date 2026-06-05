@@ -354,43 +354,6 @@ score = silhouette_score(
 
 st.markdown("---")
 
-st.markdown(
-f"""
-<div style="
-background:linear-gradient(
-90deg,#6A11CB,#2575FC);
-padding:15px;
-border-radius:12px;
-text-align:center;
-">
-
-<h2 style="color:white;">
-📊 Silhouette Score : {score:.4f}
-</h2>
-
-</div>
-""",
-unsafe_allow_html=True
-)
-
-with st.expander(
-    "📘 What is Silhouette Score?"
-):
-
-    st.write(f"""
-Silhouette Score measures how well the clusters are separated.
-
-🟢 0.70 - 1.00 → Excellent
-
-🟡 0.50 - 0.70 → Good
-
-🟠 0.25 - 0.50 → Fair
-
-🔴 Below 0.25 → Poor
-
-Current Score: {score:.4f}
-""")
-
 with st.expander(
     "🎯 What makes GMM different?"
 ):
