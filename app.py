@@ -153,15 +153,13 @@ df["Cluster"] = labels
 
 st.markdown(
     """
-    <div class='glass-card'>
-        <p class='title'>
-            🎯 Gaussian Mixture Model
-        </p>
+    <h1 style='text-align:center;color:#38bdf8;'>
+    🎯 Gaussian Mixture Model
+    </h1>
 
-        <p class='subtitle'>
-            Probabilistic Customer Segmentation Dashboard
-        </p>
-    </div>
+    <h4 style='text-align:center;color:white;'>
+    Probabilistic Customer Segmentation Dashboard
+    </h4>
     """,
     unsafe_allow_html=True
 )
@@ -217,34 +215,29 @@ if st.sidebar.button("Predict Cluster"):
     }
 
     st.markdown(
-            f"""
-            <div style="
-            background:linear-gradient(
-                135deg,
-                #8b5cf6,
-                #3b82f6
-            );
-            padding:25px;
-            border-radius:20px;
-            text-align:center;
-            box-shadow:0px 10px 25px rgba(0,0,0,0.3);
-            ">
+    f"""
+    <div style="
+    background:linear-gradient(135deg,#8b5cf6,#3b82f6);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.3);
+    margin-top:20px;
+    ">
 
-            <h1 style="color:white;">
-                🎯 Cluster {predicted_cluster}
-            </h1>
+    <h1 style="color:white;">
+    🎯 Cluster {predicted_cluster}
+    </h1>
 
-            <h2 style="color:white;">
-                {cluster_names.get(predicted_cluster)}
-            </h2>
+    <h2 style="color:white;">
+    {cluster_names.get(predicted_cluster)}
+    </h2>
 
-            <p style="color:white;">
-                Predicted using Gaussian Mixture Model
-            </p>
-        </div>
-        """,
-        unsafe_allow_html=True
-    )
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+
 
     st.subheader(
         "Cluster Membership Probability"
